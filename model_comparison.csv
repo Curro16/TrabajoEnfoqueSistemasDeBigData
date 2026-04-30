@@ -1,0 +1,3 @@
+Modelo,MAE,RMSE,R²
+Regresión Lineal,34.39,44.78,0.4481
+Random Forest,28.06,38.69,0.588

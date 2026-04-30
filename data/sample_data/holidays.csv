@@ -1,0 +1,14 @@
+date,holiday_name,is_national_holiday,is_regional_holiday
+2022-01-01,New Year's Day,True,False
+2022-12-25,Christmas Day,True,False
+2022-12-31,New Year's Eve,False,True
+2023-01-01,New Year's Day,True,False
+2023-12-25,Christmas Day,True,False
+2024-01-01,New Year's Day,True,False
+2024-12-25,Christmas Day,True,False
+2022-11-24,Black Friday,False,True
+2022-11-25,Cyber Monday,False,True
+2023-11-24,Black Friday,False,True
+2023-11-25,Cyber Monday,False,True
+2024-11-24,Black Friday,False,True
+2024-11-25,Cyber Monday,False,True

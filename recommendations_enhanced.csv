@@ -1,0 +1,11 @@
+product_id,avg_daily_sales,current_stock,reorder_point,recommended_order,days_until_out,risk_level,alert,product_name
+1,119.5,99,836,1933,0,CRÍTICO,🔴,Producto Estrella A
+2,105.4,352,737,1439,3,CRÍTICO,🔴,Producto Premium B
+3,92.9,125,650,1454,1,CRÍTICO,🔴,Producto Básico C
+4,120.1,370,840,1672,3,CRÍTICO,🔴,Producto Estacional D
+5,110.0,429,769,1440,3,CRÍTICO,🔴,Producto Económico E
+6,135.7,297,950,2010,2,CRÍTICO,🔴,Producto Gourmet F
+7,88.0,496,616,1000,5,CRÍTICO,🔴,Producto Familiar G
+8,99.9,457,699,1241,4,CRÍTICO,🔴,Producto Infantil H
+9,124.7,81,873,2039,0,CRÍTICO,🔴,Producto Lujo I
+10,108.3,242,758,1598,2,CRÍTICO,🔴,Producto Diario J

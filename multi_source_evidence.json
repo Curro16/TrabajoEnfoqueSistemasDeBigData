@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-04-29T13:53:40.468515",
+  "sources": [
+    {
+      "Fuente": "CSV Files",
+      "Tipo": "Local Storage",
+      "Registros": "109,600 + promociones + clima",
+      "Estado": "✅ ACTIVO"
+    },
+    {
+      "Fuente": "Weather REST API",
+      "Tipo": "External API",
+      "Registros": "Tiempo real",
+      "Estado": "✅ ACTIVO"
+    },
+    {
+      "Fuente": "Holidays REST API",
+      "Tipo": "External API",
+      "Registros": "5 festivos",
+      "Estado": "✅ ACTIVO"
+    }
+  ],
+  "integrated_data": {
+    "source": "CSV",
+    "records": 109600,
+    "weather_today": 24.7,
+    "holidays_count": 5,
+    "integration_timestamp": "2026-04-29T13:53:40.468243"
+  },
+  "files_generated": []
+}

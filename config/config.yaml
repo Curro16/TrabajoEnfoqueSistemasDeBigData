@@ -1,0 +1,70 @@
+# SuperFresh Forecasting System Configuration
+
+spark:
+  app_name: "SuperFreshForecast"
+  master: "local[*]"
+  executor_memory: "4g"
+  driver_memory: "2g"
+  config:
+    spark.sql.adaptive.enabled: "true"
+    spark.sql.adaptive.coalescePartitions.enabled: "true"
+
+aws:
+  s3:
+    bucket: "superfresh-forecast-data"
+    raw_path: "raw/"
+    processed_path: "processed/"
+    models_path: "models/"
+  region: "us-east-1"
+
+data_sources:
+  sales:
+    path: "data/sample_data/sales_history.csv"
+    format: "csv"
+  promotions:
+    path: "data/sample_data/promotions.csv"
+    format: "csv"
+  weather:
+    path: "data/sample_data/weather_data.csv"
+    format: "csv"
+  holidays:
+    path: "data/sample_data/holidays.csv"
+    format: "csv"
+  postgresql:
+    host: "localhost"
+    port: 5432
+    database: "superfresh"
+    table: "inventory"
+
+forecasting:
+  prophet:
+    seasonality_mode: "multiplicative"
+    yearly_seasonality: true
+    weekly_seasonality: true
+    daily_seasonality: false
+    changepoint_prior_scale: 0.05
+    seasonality_prior_scale: 10.0
+    holidays_prior_scale: 10.0
+  random_forest:
+    n_estimators: 100
+    max_depth: 10
+    min_samples_split: 5
+    min_samples_leaf: 2
+    random_state: 42
+
+optimization:
+  hyperparameter_tuning:
+    enabled: true
+    cv_folds: 5
+    n_iter: 20
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: true
+
+visualization:
+  power_bi:
+    connection_type: "postgresql"
+    server: "localhost"
+    database: "superfresh_bi"
